@@ -1,20 +1,18 @@
-# Snuffy
-
 Please scribble on this page. Answer unanswered questions. Pose more. Go nuts.
 
-## Goal
+# Initial Goal
 Extract the textual content of a web page.
 
 More specifically, extract that "main attraction" content: the content the user went there to read. Equivalently, extract the content the URL stably refers to, not ads or nav or noise that change dynamically.
 
 Our proximal use case is to provide input to a full-text indexer, likely client-side, to augment Awesome Bar results.
 
-## Prior art
+# Prior art
 * [Readability](Readability) (used in Safari, FF Reader View). This is a very good start but has high standards for getting the answer "right", giving up altogether when it lacks confidence. For Awesome Bar purposes, it's more important to index something (even if it's every textual thing on the page) rather than nothing. Err on the side of extracting too much.
 * OmniWeb's full-text indexing of visited pages
 * [Chrome's distraction-free-browsing mode](http://the-digital-reader.com/2015/02/25/google-launches-distraction-free-reading-mode-for-chrome/)
 
-## Indicators
+# Indicators
 Things we can look at to identify The Content:
 * A div tag with p tags in it (Readability)
 * HTML density
@@ -24,8 +22,8 @@ Things we can look at to identify The Content:
 * Repeatedness of phrases (expensive) (unprecedented)
 * Stability over time (vs. changing ads etc.)
 
-## People to talk to
+# People to talk to
 * Olivier over in Content Services, Rebecca Weis, and Chuck Harmston worked on automatic page categorization.
 
-## Crazy ideas
+# Crazy ideas
 * Crowdsource-train the thing.
