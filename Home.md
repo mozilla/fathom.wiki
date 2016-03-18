@@ -3,7 +3,7 @@ Please scribble on this page. Answer unanswered questions. Pose more. Go nuts.
 # Initial Goal
 Extract the textual content of a web page.
 
-More specifically, extract that "main attraction" content: the content the user went there to read. Equivalently, extract the content the URL stably refers to, not ads or nav or noise that change dynamically.
+More specifically, extract the "main attraction" content: the content the user went there to read. Equivalently, extract the content the URL stably refers to, not ads or nav or noise that change dynamically.
 
 Our proximal use case is to provide input to a full-text indexer, likely client-side, to augment Awesome Bar results.
 
