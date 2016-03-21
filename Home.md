@@ -32,6 +32,14 @@ Things we can look at to identify The Content or other metadata:
 * Stability over time (vs. changing ads etc.)
 * [oEmbed](http://oembed.com/) embeds
 * Microformats (which Firefox has a full parser for already)
+* Open Graph data
+
+# Extract
+* Content
+* Whether a page appears to be one thing (an article) or a list of things (an index, etc.)
+* Dominant colors
+* Icons (beyond favicon?)
+* Page category (recipe, comic, article, photo, video). What if Firefox had a recipe box, for instance? You could search for recipes which used certain ingredients (that you had)—or didn't (vegetarian). Really opens up the potential for semantic querying.
 
 # People to talk to
 * Olivier over in Content Services, Rebecca Weis, and Chuck Harmston worked on automatic page categorization.
