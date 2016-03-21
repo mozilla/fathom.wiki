@@ -7,6 +7,11 @@ More specifically, extract the "main attraction" content: the content the user w
 
 Our proximal use case is to provide input to a full-text indexer, likely client-side, to augment Awesome Bar results.
 
+# Other Possible Uses
+* Provide lighter page downloads for people with lower bandwidth or battery.
+* Enable meeting accessibility needs in clever new ways.
+* Feed into (or be) a categorizer of web pages so we could, for example, cluster ActivityStream entries.
+
 # Prior art
 * [Readability](Readability) (used in Safari, FF Reader View). This is a very good start but has high standards for getting the answer "right", giving up altogether when it lacks confidence. For Awesome Bar purposes, it's more important to index something (even if it's every textual thing on the page) rather than nothing. Err on the side of extracting too much.
 * OmniWeb's full-text indexing of visited pages
