@@ -13,6 +13,7 @@ Our proximal use case is to provide input to a full-text indexer, likely client-
 * [Chrome's distraction-free-browsing mode](http://the-digital-reader.com/2015/02/25/google-launches-distraction-free-reading-mode-for-chrome/)
 * [Diffbot](https://en.wikipedia.org/wiki/Diffbot), a startup that extracts semantic data from web pages using visual cues
 * [FTS plans for Places circa Firefox 3 & 4](https://wiki.mozilla.org/Places:Full_Text_Indexing)
+* [Methods for Web Content Analysis and Context Detection](https://github.com/Cap7pdx/phoenix-node) - research paper from PSU Capstone program
 
 # Indicators
 Things we can look at to identify The Content or other metadata:
