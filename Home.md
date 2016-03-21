@@ -11,7 +11,7 @@ Our proximal use case is to provide input to a full-text indexer, likely client-
 * [Readability](Readability) (used in Safari, FF Reader View). This is a very good start but has high standards for getting the answer "right", giving up altogether when it lacks confidence. For Awesome Bar purposes, it's more important to index something (even if it's every textual thing on the page) rather than nothing. Err on the side of extracting too much.
 * OmniWeb's full-text indexing of visited pages
 * [Chrome's distraction-free-browsing mode](http://the-digital-reader.com/2015/02/25/google-launches-distraction-free-reading-mode-for-chrome/)
-* 
+* [Diffbot](https://en.wikipedia.org/wiki/Diffbot), a startup that extracts semantic data from web pages using visual cues
 
 # Indicators
 Things we can look at to identify The Content or other metadata:
