@@ -14,6 +14,7 @@ Our proximal use case is to provide input to a full-text indexer, likely client-
 * [Diffbot](https://en.wikipedia.org/wiki/Diffbot), a startup that extracts semantic data from web pages using visual cues
 * [FTS plans for Places circa Firefox 3 & 4](https://wiki.mozilla.org/Places:Full_Text_Indexing)
 * [Methods for Web Content Analysis and Context Detection](https://github.com/Cap7pdx/phoenix-node) - research paper from PSU Capstone program
+* [Embedly](http://embed.ly/) is a service that pulls out things like dominant colors, content, and keywords from pages. We're using it in ActivityStream.
 
 # Indicators
 Things we can look at to identify The Content or other metadata:
