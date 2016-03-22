@@ -16,3 +16,8 @@ This is roughly accurate as of [the Arc90 Labs work](https://github.com/baojie/a
   * Their scores are ≥1/5 of the winner
   * They're at least 80 chars long and have low link density or
   * They're short but have no links and have at least one thing that looks like a sentence.
+
+# Differences we'd like
+For our purposes, we would need…
+* *Some* output even if we aren't confident that it's the main content. Err on the side of too much.
+* No automatic traversal to additional pages of paginated content
