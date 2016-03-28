@@ -1,4 +1,4 @@
-Chrome uses [DOM Distiller](https://github.com/chromium/dom-distiller) to simplify pages for reading mode and printing (printing maybe Canary only?).
+Chrome uses [DOM Distiller](https://github.com/chromium/dom-distiller) to simplify pages for reading mode and printing (printing maybe Canary only?). Here's [how you turn it on](http://the-digital-reader.com/2015/02/25/google-launches-distraction-free-reading-mode-for-chrome/).
 
 First, she trained a model manually based on some representative set of typical pages to characterize a page as being "worth distilling" based on some cheap to compute features (their [readme](https://github.com/chromium/dom-distiller/tree/master/heuristics/distillable)). It looks like those features are [here](https://github.com/chromium/dom-distiller/blob/3b3253f65cbeb3834b72734a56f83b9ea0116e44/heuristics/distillable/extract_features.js#L77-L96), with much discussion about them on [this commit](https://codereview.chromium.org/1419033004/). I find all the crunchy details in [her source](https://code.google.com/p/chromium/codesearch#chromium/src/third_party/WebKit/Source/core/dom/DocumentStatisticsCollector.cpp).
 
