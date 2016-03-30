@@ -3,6 +3,8 @@ Please scribble on this page. Answer unanswered questions. Pose more. Go nuts.
 # Broad Goal
 Classify parts of a web page relative to each other and in absolute terms. Find the most likely title, the most likely body text, the most likely next/prev button. But also decide whether there is likely any body text at all or any next button at all. It's fuzzy classification on independent axes.
 
+Reason about the nature of the page, and individual components within the page. What is a likely intent of a user visiting? What are the interesting entities? Structure it so that it's easy to add additional modules to further enhance classification and process reasoned data.
+ 
 Our proximal use case is to provide input to a full-text indexer, likely client-side, to augment Awesome Bar results.
 
 # Other Possible Uses
