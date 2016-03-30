@@ -1,15 +1,13 @@
 Please scribble on this page. Answer unanswered questions. Pose more. Go nuts.
 
-# Initial Goal
-Extract the textual content of a web page.
-
-More specifically, extract the "main attraction" content: the content the user went there to read. Equivalently, extract the content the URL stably refers to, not ads or nav or noise that change dynamically.
+# Broad Goal
+Classify parts of a web page relative to each other and in absolute terms. Find the most likely title, the most likely body text, the most likely next/prev button. But also decide whether there is likely any body text at all or any next button at all. It's fuzzy classification on independent axes.
 
 Our proximal use case is to provide input to a full-text indexer, likely client-side, to augment Awesome Bar results.
 
 # Other Possible Uses
 * Provide lighter page downloads for people with lower bandwidth or battery.
-* Enable meeting accessibility needs in clever new ways.
+* Enable meeting accessibility needs in clever new ways (key equivalents for prev/next navigation and more).
 * Feed into (or be) a categorizer of web pages so we could, for example, cluster ActivityStream entries.
 
 # Prior art
