@@ -1,3 +1,5 @@
+It's still very early, and nothing is finalized yet, but this is to give you an idea how to accomplish things by declaring rules and associated verbs.
+
 ```javascript
 var bodyTextExtractorRules = [
     // Score by length of directly contained text:
