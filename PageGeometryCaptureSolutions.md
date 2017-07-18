@@ -30,5 +30,9 @@ Add more mocking to our in-JS DOM representation (jsdom or domino) so it claims 
 
 * Crawling the page, addressing each node could be expensive depending on how we choose to do it. 
 
+## Implementation Ideas
+
+* Use Selenium to crawl the page, write locations to a file? (I have this somewhat working I think?)
+
 
 # (please add more)
