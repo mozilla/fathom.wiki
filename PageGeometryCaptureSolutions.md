@@ -27,7 +27,7 @@ Add more mocking to our in-JS DOM representation (jsdom or domino) so it claims 
 
 ## Cons
 * If we wanted to capture more about the page later, there's no guarantee we have access to the original. (How do browsers capture "web archives"? Do they rewrite URLs or just let the local pages fetch remote resources?)
-
+* More coding to do? Not sure.
 * Crawling the page, addressing each node could be expensive depending on how we choose to do it. 
 
 ## Implementation Ideas
