@@ -38,6 +38,7 @@ Add more mocking to our in-JS DOM representation (jsdom or domino) so it claims 
 ## Implementation Ideas
 
 * Use Selenium to crawl the page, write locations to a file? (I have this somewhat working I think?)
+* Node to number map
 
 
 # (please add more)
