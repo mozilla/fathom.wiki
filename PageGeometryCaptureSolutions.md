@@ -16,8 +16,8 @@ One solution would be to include the CSS and images and such in our test data, b
 
 ## Cons
 * This would necessarily change the `<img src>` attrs and other such links, which a ruleset might want to examine.
-* Repository bloat
-* Makes collecting test data more time consuming
+* Repository bloat (mitigated by breaking the product detection work off into its own repo, which isn't a bad idea anyway)
+* Makes collecting test data more time consuming. *Unless well automated—Erik*
 
 # More mocking
 Add more mocking to our in-JS DOM representation (jsdom or domino) so it claims to know the sizes and positions of things. Or do that mocking off to the side, with special lookup procedures. We'd have to crawl the original page and squirrel away each [interesting] node's geometry information for later. Implicit in this is the need for a way to durably address each node. (Worst case, I you could use the path from root (html.1/body.1/div.1/div.2/p.3) or the index of the tag's opener within the file, either in terms of "the nth tag in the file" or "tag at byte offset n". Hopefully there's a better idea. At least the first one you can figure out if all you have is the node—by walking upward to the root and looking around at siblings. Kind of expensive, though. Of course, we could do it once per page and then just keep a big hash in RAM. But I'm getting ahead of myself.)
