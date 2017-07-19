@@ -20,7 +20,7 @@ One solution would be to include the CSS and images and such in our test data, b
 * Makes collecting test data more time consuming. *Unless well automated—Erik*
 
 ## Commentary
-Safari does a darn good job of this, even catching (as Firefox doesn't), CSS-based background images. It stuffs everything into a huge plist file, recording the original URL and base64'd contents of each resource. We could extract from it trivially, but I'm not sure how to get it reconstituted in anything but Safari. As an extra-special bonus, img src attrs appear to still be the remote URLs, but they load just the same.
+Safari does a darn good job of this, even catching (as Firefox doesn't), CSS-based background images. It stuffs everything into a huge plist file, recording the original URL and base64'd contents of each resource. We could extract from it trivially, but I'm not sure how to get it reconstituted in anything but Safari. As an extra-special bonus, img src attrs appear to still be the remote URLs when examined from JS, but they load just the same.
 
 Chrome does a middling job. It saves as a regular HTML page plus a folder full of assets. It also pulls down background-image resources. However, it is bad at showing them again. For example, an Amazon product page, saved then loaded without network access, will not show the shopping cart icon in the navbar, which is made of a CSS background image whose CSS is generated and attached to nodes by JS. Unsurprisingly, the original, non-local address of the image remains in the JS. *This shows that even replacing the `<img src>` attrs would be grossly insufficient on real-world pages.*
 
