@@ -12,13 +12,12 @@ Here are some possibilities:
 One solution would be to include the CSS and images and such in our test data, but that would necessarily change the <img src> attrs and such, which a ruleset might want to examine.
 
 ## Pros
-* Can see the original page in all its visual glory at any time
-* Can extract new, unanticipated data from old pages for trying new rules. (Otherwise, we'd have to throw away our corpus and start over.)
+* Can see the original page in all its visual glory at any time, to orient rule developers and help them intuit new rules to try
+* Can extract *any* new, unanticipated data from old pages for trying new rules.
 
 ## Cons
-* This would necessarily change the `<img src>` attrs and other such links, which a ruleset might want to examine. (Not in Safari! See below.)
 * Repository bloat (mitigated by breaking the product detection work off into its own repo, which isn't a bad idea anyway)
-* Makes collecting test data more time consuming. *Unless well automated—Erik*
+* Have to run tuning and at least some tests in a (possibly headless) browser, with the attendant complexity of karma and sockets and timeouts and leaks and and and....
 
 ## Commentary
 Safari does a darn good job of this, even catching (as Firefox doesn't), CSS-based background images. It stuffs everything into a huge plist file, recording the original URL and base64'd contents of each resource. We could extract from it trivially, but I'm not sure how to get it reconstituted in anything but Safari. As an extra-special bonus, img src attrs appear to still be the remote URLs when examined from JS, but they load just the same.
@@ -29,12 +28,12 @@ Chrome does a middling job. It saves as a regular HTML page plus a folder full o
 Add more mocking to our in-JS DOM representation (jsdom or domino) so it claims to know the sizes and positions of things. Or do that mocking off to the side, with special lookup procedures. We'd have to crawl the original page and squirrel away each [interesting] node's geometry information for later. Implicit in this is the need for a way to durably address each node. (Worst case, I you could use the path from root (html.1/body.1/div.1/div.2/p.3) or the index of the tag's opener within the file, either in terms of "the nth tag in the file" or "tag at byte offset n". Hopefully there's a better idea. At least the first one you can figure out if all you have is the node—by walking upward to the root and looking around at siblings. Kind of expensive, though. Of course, we could do it once per page and then just keep a big hash in RAM. But I'm getting ahead of myself.)
 
 ## Pros
-* No headless browser needed, with the attendant memory leaks, perf problems, and troublesome complexity of karma and sockets and timeouts and and and....
+* No browser needed during tests and tuning
 
 ## Cons
-* If we wanted to capture more about the page later, there's no guarantee we have access to the original. (How do browsers capture "web archives"? Do they rewrite URLs or just let the local pages fetch remote resources?)
+* If we wanted to capture more about the page later, there's no guarantee we have access to the original. (Mitigation: capture a LOT, like all the attrs and computed CSS of every node, along with their dimensions and positions. Also, save a webarchive as well, just for human reference and, if the effort warrants, future mechanical extraction.)
 * More coding to do? Not sure.
-* Crawling the page, addressing each node could be expensive depending on how we choose to do it. 
+* Will storage requirements be even larger than the Preserve Assets approach? Estimate.
 
 ## Implementation Ideas
 
