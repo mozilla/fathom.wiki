@@ -13,6 +13,7 @@ One solution would be to include the CSS and images and such in our test data, b
 
 ## Pros
 * Can see the original page in all its visual glory at any time
+* Can extract new, unanticipated data from old pages for trying new rules. (Otherwise, we'd have to throw away our corpus and start over.)
 
 ## Cons
 * This would necessarily change the `<img src>` attrs and other such links, which a ruleset might want to examine. (Not in Safari! See below.)
