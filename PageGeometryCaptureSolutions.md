@@ -1,6 +1,6 @@
 This is an editable place to discuss https://github.com/mozilla/fathom/issues/69.
 
-Partway through implementing https://github.com/mozilla/fathom/issues/18, I noticed that it takes more than simply HTML to reconsistute the geometry of a page. That is, a mere headless browser does not suffice to deliver the additional signal we wanted. Let's choose a solution.
+Partway through implementing https://github.com/mozilla/fathom/issues/18, I noticed that it takes more than simply HTML to reconstitute the geometry of a page. That is, a mere headless browser does not suffice to deliver the additional signal we wanted. Let's choose a solution.
 
 # Goals
 * Don't require the network at test-running or tuning time.
